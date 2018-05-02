@@ -9,6 +9,8 @@ At a 50,000 foot view, docker allows us to install other software with no mess a
 - [Mac OSX >= 10.10.3](https://www.docker.com/docker-mac)
 - [Mac OSC <= 10.10.3](https://docs.docker.com/toolbox/overview/)
 - [Linux](https://docs.docker.com/install/linux/docker-ce/debian/)
+
+**EVERYONE SIGN UP**
 - [signup for dockerhub](https://hub.docker.com/)
 
 ### Singularity (Optional)
@@ -23,6 +25,8 @@ Git is your one stop shop version control solution.
 - [Windows](https://git-scm.com/download/win)
 - [Mac OSX](https://git-scm.com/download/mac)
 - Linux: should already be installed :)
+
+**EVERYONE SIGN UP**
 - [signup for github](https://github.com/)
 
 ### Interactive Development Environment (IDE)
@@ -33,3 +37,7 @@ While we could write code in notepad or any simple text editor, these text edito
 
 - [sublime](https://www.sublimetext.com/)
  
+
+### Slack
+- [Join brainhack on slack!](https://brainhack-slack-invite.herokuapp.com/)
+    - Join the channel `#bhg-iowa` (click on channels and search `bhg-iowa`)
